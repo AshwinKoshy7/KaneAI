@@ -1,0 +1,6 @@
+# Ignore LambdaTest config and other local settings
+.lambdatest/
+
+# Ignore git folder (already tracked) and common OS files
+# .DS_Store
+# Thumbs.db
